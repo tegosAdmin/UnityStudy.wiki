@@ -10,6 +10,10 @@ Scaler2で作るっぽい
 
 https://www.youtube.com/c/Unity3DJapan
 
+## 順番
+ソース「ひろはす」さん
+以下の順に公式動画を攻めていく
+
 ## まずここから「3D インタラクティブ開発入門」
 
 https://learn.unity.com/project/3d-intarakuteibukai-fa-ru-men?language=ja
@@ -18,9 +22,6 @@ https://learn.unity.com/project/3d-intarakuteibukai-fa-ru-men?language=ja
 
 https://learn.unity.com/project/bolt-roll-a-ball-tutorial
 
-## 玉転がし
-
-https://learn.unity.com/project/bolt-roll-a-ball-tutorial
 
 ## 2Dゲーム
 
