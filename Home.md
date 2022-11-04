@@ -30,3 +30,9 @@ https://learn.unity.com/tutorial/video-2d-game-kit-walkthrough-jp?language=ja
 ## 収益化とユーザー獲得の基礎
 
 https://learn.unity.com/tutorial/shou-yi-hua-toyuzahuo-de-noji-chu?language=ja
+
+## 収益化広告用語集
+
+[コース用語集.pdf](https://github.com/tegosAdmin/UnityStudy/files/9942385/default.pdf)
+
+
