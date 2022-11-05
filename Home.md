@@ -18,6 +18,9 @@ https://www.youtube.com/c/Unity3DJapan
 
 https://learn.unity.com/project/3d-intarakuteibukai-fa-ru-men?language=ja
 
+https://learn.unity.com/tutorial/navigation-in-the-editor-2019?uv=2019.2&projectId=5e7129cfedbc2a0c865eeec7
+
+
 ## 玉転がし
 
 https://learn.unity.com/project/bolt-roll-a-ball-tutorial
