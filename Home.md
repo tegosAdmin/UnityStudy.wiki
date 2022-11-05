@@ -30,6 +30,10 @@ https://learn.unity.com/project/bolt-roll-a-ball-tutorial
 
 https://learn.unity.com/tutorial/video-2d-game-kit-walkthrough-jp?language=ja
 
+### アセット
+
+https://assetstore.unity.com/packages/templates/tutorials/2d-game-kit-107098?locale=ja-JP
+
 ## 収益化とユーザー獲得の基礎
 
 https://learn.unity.com/tutorial/shou-yi-hua-toyuzahuo-de-noji-chu?language=ja
@@ -47,3 +51,5 @@ https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#
 * E - 回転
 * R - 変形
 * Y - 上記の複合
+
+
