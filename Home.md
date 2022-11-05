@@ -30,11 +30,11 @@ https://learn.unity.com/project/bolt-roll-a-ball-tutorial
 
 https://learn.unity.com/tutorial/video-2d-game-kit-walkthrough-jp?language=ja
 
-### アセット
+* アセット
 
 https://assetstore.unity.com/packages/templates/tutorials/2d-game-kit-107098?locale=ja-JP
 
-* editorでコンパイルエラーになる。簡単に進むはずが意外にむずいので回避。
+* editorでコンパイルエラーになる。簡単に進むはずが意外にむずいので回避（2022/11/05）
 
 ## 収益化とユーザー獲得の基礎
 
