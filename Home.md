@@ -54,4 +54,6 @@ https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#
 * R - 変形
 * Y - 上記の複合
 
+** 斜め視点に戻したいとき -> 画面右上 ■をshiftを押しながらクリック
+
 
