@@ -34,6 +34,8 @@ https://learn.unity.com/tutorial/video-2d-game-kit-walkthrough-jp?language=ja
 
 https://assetstore.unity.com/packages/templates/tutorials/2d-game-kit-107098?locale=ja-JP
 
+* editorでコンパイルエラーになる。簡単に進むはずが意外にむずいので回避。
+
 ## 収益化とユーザー獲得の基礎
 
 https://learn.unity.com/tutorial/shou-yi-hua-toyuzahuo-de-noji-chu?language=ja
