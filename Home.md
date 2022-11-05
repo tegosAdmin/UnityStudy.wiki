@@ -38,4 +38,11 @@ https://learn.unity.com/tutorial/shou-yi-hua-toyuzahuo-de-noji-chu?language=ja
 
 [コース用語集.pdf](https://github.com/tegosAdmin/UnityStudy/files/9942385/default.pdf)
 
+### まずは使い方を知る
 
+https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#
+
+* Q - 移動
+* W - 移動
+* E - 回転
+* R - 変形
