@@ -46,3 +46,4 @@ https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#
 * W - 移動
 * E - 回転
 * R - 変形
+* Y - 上記の複合
