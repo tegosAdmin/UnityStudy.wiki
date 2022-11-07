@@ -56,4 +56,8 @@ https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#
 
 ** 斜め視点に戻したいとき -> 画面右上 ■をshiftを押しながらクリック
 
+## Create with Code(ボールは途中良いとこまで行ったが視点をFPSチックにする箇所で挫折)
+
+https://learn.unity.com/tutorial/set-up-your-first-project-in-unity-1?uv=2020.3&courseId=5cf96c41edbc2a2ca6e8810f&projectId=5caccdfbedbc2a3cef0efe63#
+
 
