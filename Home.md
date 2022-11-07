@@ -64,4 +64,5 @@ https://learn.unity.com/tutorial/set-up-your-first-project-in-unity-1?uv=2020.3&
 * S - 縮小
 * A - 左
 * D - 右
+* F - フォーカス
 
