@@ -60,4 +60,8 @@ https://learn.unity.com/tutorial/navigation-in-the-editor-2019-3#
 
 https://learn.unity.com/tutorial/set-up-your-first-project-in-unity-1?uv=2020.3&courseId=5cf96c41edbc2a2ca6e8810f&projectId=5caccdfbedbc2a3cef0efe63#
 
+* W - 拡大
+* S - 縮小
+* A - 左
+* D - 右
 
