@@ -92,3 +92,11 @@ https://learn.unity.com/tutorial/set-up-your-first-project-in-unity-1?uv=2020.3&
 https://learn.unity.com/tutorial/challenge-1-steer-a-plane-through-obstacles-in-the-sky?uv=2020.3&courseId=5cf96c41edbc2a2ca6e8810f&projectId=5caccdfbedbc2a3cef0efe63
 
 
+## [Game A Week ルール](https://orotiyamatano.hatenablog.com/entry/gameaweek)
+
+1. 毎週ゲームを作る月曜日の12:00にプロジェクトを開始し、日曜日の23:59までにゲームを作り上げること
+1. 毎週ゲームをリリースする作ったものは例えクソゲーでもWebサイトを通じて配信を行うこと。
+1. 作り終えたゲームは修正しないゲーム完成後は手を入れてはダメ。
+1. パターン化を避ける毎週、異なることにチャレンジすること。例えば[デジタルゲーム](http://d.hatena.ne.jp/keyword/%A5%C7%A5%B8%A5%BF%A5%EB%A5%B2%A1%BC%A5%E0)を作る代わりに[アナログゲーム](http://d.hatena.ne.jp/keyword/%A5%A2%A5%CA%A5%ED%A5%B0%A5%B2%A1%BC%A5%E0)を作る、アクションゲームではなくパズルゲームを作る、など
+1. 振り返りを行う
+   作って良かったところ、間違っていたところ、興味深かったところ、などをまとめておきます。作ったゲームは何人かにプレイしてもらい感想を聞くこと。そしてその感想をまとめておくこと
