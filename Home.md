@@ -103,12 +103,3 @@ https://learn.unity.com/course/create-with-code
 1. 振り返りを行う
    作って良かったところ、間違っていたところ、興味深かったところ、などをまとめておきます。作ったゲームは何人かにプレイしてもらい感想を聞くこと。そしてその感想をまとめておくこと
 
-
-## Umotion pro
-
-* ブラックフライデーで半額になっていたので購入（5300円くらい）
-* ウィンドウ -> パッケージマネージャー -> 左上プルダウン「マイアセット」 -> インポート
-* ウィンドウ -> Umotion -> clip editor、Pose editor を追加
-
-以下からモデルをダウンロード(unityちゃん公式)
-https://unity-chan.com/download/index.php
