@@ -80,6 +80,7 @@ https://learn.unity.com/tutorial/set-up-your-first-project-in-unity-1?uv=2020.3&
   * 追加すると「色」「動き」が変わる
   * C#はPGはにとっては楽勝レベルなので安心せよ。
   * Speedを表現する変数はpublicで切るっぽい
+  * public変数はGUIから操作可能になる
 
 
 ![スクリーンショット 2022-11-11 8 11 21](https://user-images.githubusercontent.com/92899345/201225803-a8ea4a1b-e301-416d-ad52-4c1a90088fc0.png)
