@@ -9,3 +9,6 @@
 * 
 以下からモデルをダウンロード(unityちゃん公式)
 https://unity-chan.com/download/index.php
+
+参考にした動画
+https://www.youtube.com/watch?v=PjzGfP74XfA
